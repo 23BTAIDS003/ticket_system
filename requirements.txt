@@ -1,0 +1,2 @@
+# No external dependencies required - uses Python standard library
+# If you prefer pandas for large CSV handling, add: pandas
